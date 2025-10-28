@@ -27,7 +27,7 @@
     "compatibility": "^1.8.0"
   },
   "dependencies": {
-    "validator": "10.4.0",
+    "validator": "13.15.20",
     "screenfull": "3.0.0"
   }
 }
